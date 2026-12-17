@@ -1,6 +1,6 @@
 cask "cumulus" do
-  version "1.2.1"
-  sha256 "5cb5ae16728dcf59f7433045fe599d14e84bc14bf2c3d83bc68fe577d69f298d"
+  version "1.3.1"
+  sha256 "eaca5b8efc1c4230fecc53327611e644a7b28b4fb7d081cd21c696aaf2f2d7fe"
 
   url "https://github.com/guikbsx/xcode-cloud-companion/releases/download/v#{version}/Cumulus-#{version}.zip"
   name "Cumulus"
