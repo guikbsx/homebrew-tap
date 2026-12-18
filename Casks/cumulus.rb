@@ -1,6 +1,6 @@
 cask "cumulus" do
-  version "1.3.1"
-  sha256 "eaca5b8efc1c4230fecc53327611e644a7b28b4fb7d081cd21c696aaf2f2d7fe"
+  version "1.4.0"
+  sha256 "0d343548241f6693d778954babcc9acbbd5ebb0311a3743314171fa2840ec969"
 
   url "https://github.com/guikbsx/xcode-cloud-companion/releases/download/v#{version}/Cumulus-#{version}.zip"
   name "Cumulus"
@@ -12,7 +12,7 @@ cask "cumulus" do
     strategy :github_latest
   end
 
-  depends_on macos: :tahoe
+  depends_on macos: :sonoma
 
   app "Cumulus.app"
   binary "#{appdir}/Cumulus.app/Contents/Helpers/cumulus"
